@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cold chain allocation · STU2103 E-Portfolio 2</title>
+  <meta name="description" content="Storage decision for mature green papaya, broccoli and cucumber across three rooms over five days.">
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="home">
+
+<div class="shell">
+
+  <!-- ====================================================================
+       LEFT RAIL — identical on every page. Only data-page changes.
+       ================================================================== -->
+  <aside class="rail">
+    <a class="brand" href="index.html">
+      <span class="brand__code">STU2103 · E-Portfolio 2</span>
+      <span class="brand__title">Cold chain allocation</span>
+      <span class="brand__sub">Papaya · Broccoli · Cucumber — five days, three rooms</span>
+    </a>
+
+    <nav aria-label="Sections">
+      <a href="index.html"        data-page="home"><span>00</span>Overview</a>
+      <a href="introduction.html" data-page="intro"><span>01</span>Introduction &amp; objectives<em>Member 1</em></a>
+      <a href="introduction.html#commodities" data-page="commodities"><span>02</span>Commodity profiles<em>Member 1</em></a>
+      <a href="storage.html"      data-page="storage"><span>03</span>Storage decision<em>Member 2</em></a>
+      <a href="packaging.html"    data-page="packaging"><span>04</span>Humidity, packaging &amp; atmosphere<em>Member 3</em></a>
+      <a href="monitoring.html"   data-page="monitoring"><span>05</span>Five-day checklist &amp; losses<em>Member 4</em></a>
+      <a href="conclusion.html"   data-page="conclusion"><span>06</span>Conclusion &amp; references<em>Member 5</em></a>
+    </nav>
+
+    <div class="rail__foot">
+      <b>CLO 2</b><br>
+      Apply postharvest science principles to analyse factors affecting quality and losses across
+      the postharvest supply chain.
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar"><button type="button" aria-expanded="false" aria-controls="sections">Sections</button></div>
+
+    <div class="wrap">
+
+      <header class="head">
+        <p class="eyebrow">E-Portfolio 2 <i>/</i> Group assessment <i>/</i> 20 %</p>
+        <h1>Where do three <em>incompatible</em> crops go, with only three rooms?</h1>
+        <p class="lede">
+          A distributor receives mature green papaya, broccoli and cucumber for delivery over five
+          days. It has one 5 °C cold room, one 12 °C cool room and an ambient area at roughly 27 °C —
+          and no single room suits all three commodities.
+        </p>
+      </header>
+
+      <!-- THE CASE -->
+      <section class="section">
+        <div class="sec-head">
+          <span class="sec-num">The case</span>
+          <h2>What has to be decided, and what is fixed</h2>
+        </div>
+
+        <dl class="stats">
+          <div><dt>Commodities</dt><dd>3 — papaya, broccoli, cucumber</dd></div>
+          <div><dt>Holding period</dt><dd>5 days</dd></div>
+          <div><dt>Storage options</dt><dd>5 °C · 12 °C · 27 °C</dd></div>
+          <div><dt>Failure modes</dt><dd>6 named in the brief</dd></div>
+        </dl>
+
+        <div style="margin-top:22px" data-render="zones"></div>
+
+        <div class="grid grid--2" style="margin-top:14px">
+          <div class="card card--rule">
+            <h3 class="sub" style="margin-top:0">What cannot be changed</h3>
+            <ul class="prose" style="margin:0;padding-left:1.1rem">
+              <li>One cold room, one cool room, one ambient area — no fourth option.</li>
+              <li>Five days of holding before delivery.</li>
+              <li>Only a limited amount of modified atmosphere packaging (MAP).</li>
+              <li>Humidity can be adjusted through packaging or humidification.</li>
+            </ul>
+          </div>
+          <div class="card card--rule">
+            <h3 class="sub" style="margin-top:0">What must be prevented</h3>
+            <p class="small" style="margin:0 0 10px">All six are named in the brief and each is a
+              plausible outcome of the wrong room:</p>
+            <p style="margin:0">
+              <span class="chip">Wilting</span>
+              <span class="chip">Condensation</span>
+              <span class="chip">Fermentation</span>
+              <span class="chip">Chilling injury</span>
+              <span class="chip">Rapid ripening</span>
+              <span class="chip">Decay</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- THE QUESTION -->
+      <section class="section">
+        <div class="sec-head">
+          <span class="sec-num">Question</span>
+          <h2>The decision this portfolio has to defend</h2>
+        </div>
+        <div class="card card--rule">
+          <p class="prose" style="margin:0;font-size:1.06rem;line-height:1.55">
+            How should the distributor allocate and manage the three commodities for five days to
+            minimise quality loss when no single storage facility is ideal for every product?
+          </p>
+          <p class="credit" style="margin-top:12px">
+            <b>Source:</b> STU2103 E-Portfolio 2 instruction sheet.
+          </p>
+        </div>
+      </section>
+
+      <!-- ROADMAP -->
+      <section class="section">
+        <div class="sec-head">
+          <span class="sec-num">Contents</span>
+          <h2>How the answer is built</h2>
+        </div>
+
+        <div class="grid grid--2">
+          <a class="card" href="introduction.html" style="border-bottom:1px solid var(--line)">
+            <p class="eyebrow" style="margin-bottom:8px">01 · Member 1</p>
+            <h3 class="sub" style="margin:0 0 6px">Introduction, objectives &amp; commodity profiles</h3>
+            <p class="small" style="margin:0">Why fresh produce loses quality in this scenario, the
+              three objectives, and the temperature, humidity, ethylene and chilling limits of each crop.</p>
+          </a>
+          <a class="card" href="storage.html" style="border-bottom:1px solid var(--line)">
+            <p class="eyebrow" style="margin-bottom:8px">02 · Member 2</p>
+            <h3 class="sub" style="margin:0 0 6px">Storage decision</h3>
+            <p class="small" style="margin:0">Which commodity goes into which room, and the ethylene
+              and chilling trade-offs behind that allocation.</p>
+          </a>
+          <a class="card" href="packaging.html" style="border-bottom:1px solid var(--line)">
+            <p class="eyebrow" style="margin-bottom:8px">03 · Member 3</p>
+            <h3 class="sub" style="margin:0 0 6px">Humidity, packaging &amp; atmosphere</h3>
+            <p class="small" style="margin:0">RH control, who receives the limited MAP, and the risks
+              of sweating and fermentation that come with it.</p>
+          </a>
+          <a class="card" href="monitoring.html" style="border-bottom:1px solid var(--line)">
+            <p class="eyebrow" style="margin-bottom:8px">04 · Member 4</p>
+            <h3 class="sub" style="margin:0 0 6px">Five-day checklist &amp; predicted losses</h3>
+            <p class="small" style="margin:0">Daily checks, warning signs and corrective actions, plus
+              the losses expected from the compromises made.</p>
+          </a>
+          <a class="card" href="conclusion.html" style="border-bottom:1px solid var(--line)">
+            <p class="eyebrow" style="margin-bottom:8px">05 · Member 5</p>
+            <h3 class="sub" style="margin:0 0 6px">Conclusion &amp; references</h3>
+            <p class="small" style="margin:0">The summary, the reference list and the contribution log.</p>
+          </a>
+        </div>
+      </section>
+
+      <div class="pager">
+        <a class="right" href="introduction.html">
+          <span>Next</span>Introduction &amp; objectives →
+        </a>
+      </div>
+
+      <footer class="footer">
+        <span>STU2103 Basic Postharvest Technology · CLO 2 · Group assessment</span>
+        <span>© <span data-year>2026</span></span>
+      </footer>
+
+    </div>
+  </main>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

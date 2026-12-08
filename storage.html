@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Storage decision · STU2103 E-Portfolio 2</title>
+  <meta name="description" content="Allocating papaya, broccoli and cucumber to the 5 °C, 12 °C and ambient rooms, and the trade-offs behind it.">
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="storage">
+
+<div class="shell">
+
+  <aside class="rail">
+    <a class="brand" href="index.html">
+      <span class="brand__code">STU2103 · E-Portfolio 2</span>
+      <span class="brand__title">Cold chain allocation</span>
+      <span class="brand__sub">Papaya · Broccoli · Cucumber — five days, three rooms</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="index.html"        data-page="home"><span>00</span>Overview</a>
+      <a href="introduction.html" data-page="intro"><span>01</span>Introduction &amp; objectives<em>Member 1</em></a>
+      <a href="introduction.html#commodities" data-page="commodities"><span>02</span>Commodity profiles<em>Member 1</em></a>
+      <a href="storage.html"      data-page="storage"><span>03</span>Storage decision<em>Member 2</em></a>
+      <a href="packaging.html"    data-page="packaging"><span>04</span>Humidity, packaging &amp; atmosphere<em>Member 3</em></a>
+      <a href="monitoring.html"   data-page="monitoring"><span>05</span>Five-day checklist &amp; losses<em>Member 4</em></a>
+      <a href="conclusion.html"   data-page="conclusion"><span>06</span>Conclusion &amp; references<em>Member 5</em></a>
+    </nav>
+    <div class="rail__foot">
+      <b>CLO 2</b><br>
+      Apply postharvest science principles to analyse factors affecting quality and losses across
+      the postharvest supply chain.
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar"><button type="button" aria-expanded="false" aria-controls="sections">Sections</button></div>
+
+    <div class="wrap">
+
+      <header class="head">
+        <p class="eyebrow">Section 2b <i>/</i> Storage decision <i>/</i> Member 2</p>
+        <h1>Three rooms, three crops — the allocation itself</h1>
+        <p class="lede">
+          This is the core decision of the case. Every allocation is a compromise: the room that
+          protects one commodity from chilling injury is the room that accelerates ripening in
+          another.
+        </p>
+      </header>
+
+      <!-- 2b.1 THE ROOMS -->
+      <section class="section" id="rooms">
+        <div class="sec-head">
+          <span class="sec-num">2b.1</span>
+          <h2>Available capacity</h2>
+          <span class="owner">Member 2</span>
+        </div>
+
+        <!-- Room cards come from data.js → rooms.assign -->
+        <div data-render="zones"></div>
+
+        <p class="credit" style="margin-top:10px">
+          <b>Source:</b> case scenario, E-Portfolio 2 instruction sheet.
+        </p>
+      </section>
+
+      <!-- 2b.2 DECISION MATRIX -->
+      <section class="section" id="matrix">
+        <div class="sec-head">
+          <span class="sec-num">2b.2</span>
+          <h2>Decision matrix</h2>
+          <span class="owner">Member 2</span>
+        </div>
+
+        <p class="small" style="margin:0 0 14px">
+          Mark the chosen room for each commodity, then defend the choice in the text below. One room
+          may hold two commodities if their requirements overlap.
+        </p>
+
+        <!-- EDIT: replace the empty cells with the agreed allocation -->
+        <div class="table-wrap">
+          <table class="spec">
+            <caption>Table 2 · Allocation matrix — commodity against room</caption>
+            <thead>
+              <tr>
+                <th>Commodity</th>
+                <th>5 °C cold room</th>
+                <th>12 °C cool room</th>
+                <th>27 °C ambient</th>
+                <th>Reason</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Papaya (mature green)</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Broccoli</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Cucumber</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="credit"><b>Source:</b> group original — Member 2.</p>
+      </section>
+
+      <!-- 2b.3 TRADE-OFFS -->
+      <section class="section" id="tradeoffs">
+        <div class="sec-head">
+          <span class="sec-num">2b.3</span>
+          <h2>Ethylene and chilling trade-offs</h2>
+          <span class="owner">Member 2</span>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card card--cold">
+            <h3 class="sub" style="margin-top:0">The chilling trade-off</h3>
+            <div class="pending">
+              <span class="pending__label">Being written — Member 2</span>
+              <p>Which commodity is placed below its chilling threshold, and what injury is expected
+                 (surface pitting, water-soaked areas, failure to ripen, susceptibility to decay).</p>
+            </div>
+          </div>
+          <div class="card card--ambient">
+            <h3 class="sub" style="margin-top:0">The ethylene trade-off</h3>
+            <div class="pending">
+              <span class="pending__label">Being written — Member 2</span>
+              <p>Who shares a room with whom, and what ethylene does to the neighbours — broccoli
+                 yellowing and cucumber yellowing are the sensitive cases.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub">Figure 2 — room allocation diagram</h3>
+        <figure class="fig" data-figure="roomAllocation"></figure>
+      </section>
+
+      <div class="pager">
+        <a href="introduction.html"><span>Back</span>← Introduction</a>
+        <a class="right" href="packaging.html"><span>Next</span>Humidity &amp; packaging →</a>
+      </div>
+
+      <footer class="footer">
+        <span>STU2103 Basic Postharvest Technology · CLO 2 · Group assessment</span>
+        <span>© <span data-year>2026</span></span>
+      </footer>
+
+    </div>
+  </main>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

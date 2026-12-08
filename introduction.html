@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Introduction &amp; commodity profiles · STU2103 E-Portfolio 2</title>
+  <meta name="description" content="The storage problem, the objectives of the case, and storage requirements for papaya, broccoli and cucumber.">
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="intro">
+
+<div class="shell">
+
+  <aside class="rail">
+    <a class="brand" href="index.html">
+      <span class="brand__code">STU2103 · E-Portfolio 2</span>
+      <span class="brand__title">Cold chain allocation</span>
+      <span class="brand__sub">Papaya · Broccoli · Cucumber — five days, three rooms</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="index.html"        data-page="home"><span>00</span>Overview</a>
+      <a href="introduction.html" data-page="intro"><span>01</span>Introduction &amp; objectives<em>Member 1</em></a>
+      <a href="introduction.html#commodities" data-page="commodities"><span>02</span>Commodity profiles<em>Member 1</em></a>
+      <a href="storage.html"      data-page="storage"><span>03</span>Storage decision<em>Member 2</em></a>
+      <a href="packaging.html"    data-page="packaging"><span>04</span>Humidity, packaging &amp; atmosphere<em>Member 3</em></a>
+      <a href="monitoring.html"   data-page="monitoring"><span>05</span>Five-day checklist &amp; losses<em>Member 4</em></a>
+      <a href="conclusion.html"   data-page="conclusion"><span>06</span>Conclusion &amp; references<em>Member 5</em></a>
+    </nav>
+    <div class="rail__foot">
+      <b>CLO 2</b><br>
+      Apply postharvest science principles to analyse factors affecting quality and losses across
+      the postharvest supply chain.
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar"><button type="button" aria-expanded="false" aria-controls="sections">Sections</button></div>
+
+    <div class="wrap">
+
+      <header class="head">
+        <p class="eyebrow">Section 1 <i>/</i> Introduction &amp; objectives <i>/</i> Member 1</p>
+        <h1>The problem, and what this portfolio sets out to do</h1>
+        <p class="lede">
+          Fresh produce keeps living after harvest. In this case the constraint is not knowledge but
+          capacity: three commodities with three different chill requirements, and three rooms that
+          cannot be subdivided.
+        </p>
+      </header>
+
+      <!-- 1.1 THE STORAGE PROBLEM -->
+      <section class="section" id="problem">
+        <div class="sec-head">
+          <span class="sec-num">1.1</span>
+          <h2>The storage problem</h2>
+          <span class="owner">Member 1</span>
+        </div>
+
+        <div class="prose">
+          <p>
+            The distributor holds mature green papaya, broccoli and cucumber for five days before
+            delivery to retailers, with one cold room at 5 °C, one cool room at 12 °C and an ambient
+            area at about 27 °C. The three commodities do not share a single acceptable temperature:
+            a room that suits one is either too cold for another (chilling injury) or too warm for
+            the third (accelerated ripening and water loss).
+          </p>
+        </div>
+
+        <div class="pending" style="margin-top:18px">
+          <span class="pending__label">Being written — Member 1</span>
+          <p>
+            Expand this into the full problem statement: why fresh produce loses quality after
+            harvest — respiration, transpiration and water loss, ethylene, mechanical injury,
+            chilling injury and microbial decay — and why the mismatch between the three commodities
+            and the three rooms makes a compromise unavoidable.
+          </p>
+          <p class="small">
+            Reference: <code>introduction.html</code>, section <code>#problem</code>.
+          </p>
+        </div>
+      </section>
+
+      <!-- 1.2 OBJECTIVES -->
+      <section class="section" id="objectives">
+        <div class="sec-head">
+          <span class="sec-num">1.2</span>
+          <h2>Objectives</h2>
+          <span class="owner">Member 1</span>
+        </div>
+
+        <p class="small" style="margin:0 0 14px">Two or three objectives for the case. Each should be
+          answerable from the sections that follow.</p>
+
+        <div class="grid grid--3">
+          <div class="card card--rule">
+            <p class="eyebrow" style="margin-bottom:8px">Objective 1</p>
+            <p class="small" style="margin:0">To allocate … <br><span style="color:var(--ink-3)">(pending)</span></p>
+          </div>
+          <div class="card card--rule">
+            <p class="eyebrow" style="margin-bottom:8px">Objective 2</p>
+            <p class="small" style="margin:0">To manage humidity and atmosphere … <br><span style="color:var(--ink-3)">(pending)</span></p>
+          </div>
+          <div class="card card--rule">
+            <p class="eyebrow" style="margin-bottom:8px">Objective 3</p>
+            <p class="small" style="margin:0">To monitor and predict … <br><span style="color:var(--ink-3)">(pending)</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2a COMMODITY PROFILES -->
+      <section class="section" id="commodities">
+        <div class="sec-head">
+          <span class="sec-num">2a</span>
+          <h2>Commodity profiles</h2>
+          <span class="owner">Member 1</span>
+        </div>
+
+        <div class="prose">
+          <p>
+            Every later decision follows from this table: the temperature each crop prefers, the
+            humidity it needs, whether it produces or merely responds to ethylene, and the
+            temperature below which it is injured. Empty cells are still being verified — they show
+            as an em dash until Member 1 confirms the value and its source.
+          </p>
+        </div>
+
+        <!-- TABLE 1 — generated from data.js → commodities -->
+        <div data-render="commodities" style="margin-top:18px"></div>
+
+        <h3 class="sub">Figure 1 — the same data as a comparison chart</h3>
+        <figure class="fig" data-figure="cropComparison"></figure>
+
+        <p class="credit" style="margin-top:10px">
+          <b>Note:</b> the brief requires every table and diagram to carry a title and, where the
+          work is not the group's own, a source credit.
+        </p>
+      </section>
+
+      <div class="pager">
+        <a href="index.html"><span>Back</span>← Overview</a>
+        <a class="right" href="storage.html"><span>Next</span>Storage decision →</a>
+      </div>
+
+      <footer class="footer">
+        <span>STU2103 Basic Postharvest Technology · CLO 2 · Group assessment</span>
+        <span>© <span data-year>2026</span></span>
+      </footer>
+
+    </div>
+  </main>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
